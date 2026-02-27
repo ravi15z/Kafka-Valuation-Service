@@ -32,4 +32,5 @@ public class ValuationController {
 
         return "Valuation data published to Kafka topic";
     }
+
 }

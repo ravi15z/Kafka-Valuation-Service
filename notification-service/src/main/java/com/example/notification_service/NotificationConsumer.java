@@ -16,4 +16,10 @@ public class NotificationConsumer {
         System.out.println("Notification received message: " + message);
         System.out.println("Partition: " + partition + ", Offset: " + offset);
     }
+
+    @KafkaListener(topics = "valuationEvent", groupId = "notification-group")
+    public void consumeValuationEvent(ValuationEvent event) {
+        // Placeholder for actual notification logic
+        System.out.println("Notification received event: " + event.toString());
+    }
 }

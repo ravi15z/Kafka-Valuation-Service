@@ -16,4 +16,10 @@ public class AuditConsumer {
         System.out.println("Audit received message: " + message);
         System.out.println("Partition: " + partition + ", Offset: " + offset);
     }
+
+    @KafkaListener(topics = "valuationEvent", groupId = "audit-group")
+    public void consumeValuationEvent(ValuationEvent event) {
+        // Placeholder for actual notification logic
+        System.out.println("Audit received event: " + event.toString());
+    }
 }
